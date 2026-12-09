@@ -1,7 +1,7 @@
 -- Athena funnel. Zero-count stages are kept so the result matches the Python job.
 WITH stages(stage, stage_order) AS (
     SELECT 'login', 1
-    UNION ALL 
+    UNION ALL
     SELECT 'product_view', 2
     UNION ALL
     SELECT 'add_to_cart', 3
