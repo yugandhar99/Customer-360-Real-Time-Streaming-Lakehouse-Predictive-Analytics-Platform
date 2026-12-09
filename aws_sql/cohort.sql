@@ -1,5 +1,5 @@
 -- Athena cohorts. The first ten characters of the earliest timestamp are the cohort day.
-WITH signups AS (
+WITH signups AS ( 
     SELECT
         user_id,
         MIN(timestamp) AS signup_date
