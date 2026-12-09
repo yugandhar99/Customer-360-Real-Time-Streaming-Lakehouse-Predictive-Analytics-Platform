@@ -1,5 +1,5 @@
 -- One row per event_id. Firehose and process retries can deliver the same event twice.
-SELECT 
+SELECT
     event_id,
     user_id,
     event_type,
